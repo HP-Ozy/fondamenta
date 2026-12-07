@@ -1,0 +1,93 @@
+FONDAMENTA
+Imparare il linguaggio C da zero, senza rete e senza installare niente.
+
+
+COME SI COMINCIA
+
+Apri il file index.html con un doppio clic. Si apre in un browser, il
+programma che mostra le pagine web. Non serve essere collegati a nulla.
+
+Segui la mappa: 27 strati, 247 prove. Ogni prova insegna una cosa e poi
+chiede di usarla.
+
+Se ti blocchi, apri gli indizi. Dopo tre tentativi sbagliati puoi guardare
+la soluzione.
+
+Da metà percorso alcune prove hanno un limite di passi. Un programma giusto
+ma lento non basta: bisogna trovare un'idea migliore.
+
+I progressi restano nel browser che stai usando, su questo computer. Se
+cambi browser o cancelli i suoi dati, la mappa riparte da capo: in quel caso
+premi «Apri tutti gli strati», in fondo alla mappa, e riprendi da dove vuoi.
+
+
+IN CHE ORDINE SI IMPARA
+
+La prima metà scende fino al centro della Terra. Più scendi, più ti avvicini
+al chip e più potere hai sulla macchina:
+
+1. Il linguaggio   strati 0-4     dai ordini
+2. I dati          strati 5-6     disponi i valori nella memoria
+3. La memoria      strati 7-10    usi gli indirizzi
+4. Il processore   strati 11-12   comandi i bit e le istruzioni
+5. I circuiti      strati 13-15   costruisci la macchina, fino alla corrente
+
+La seconda metà risale dall'altra parte. Con la macchina che ora conosci
+costruisci cose sempre più grandi:
+
+6. Gli algoritmi   strati 16-20   stesso risultato, molti meno passi
+7. I sistemi       strati 21-23   programmi solidi, sistema operativo, fili
+8. Il mondo        strati 24-26   database, reti di macchine, linguaggi
+
+Alla fine ci sono sei progetti da fare fuori da questa pagina, con un vero
+compilatore. Servono: gli esercizi insegnano gli attrezzi, il mestiere si
+impara con programmi veri.
+
+La pagina di ogni strato dice che cosa comandi nella macchina, che cosa ti
+serve degli strati precedenti e a che cosa ti servirà dopo.
+
+
+COME SI PASSA A QUALCUN ALTRO
+
+Copia l'intera cartella. È tutto qui dentro.
+
+
+SE LA PAGINA NON SI APRE PIÙ
+
+Tutti i file sono testo semplice: si leggono con qualunque programma che
+mostri del testo. Le lezioni, le prove e le soluzioni sono nella cartella
+tappe, in ordine, da 00.js a 26.js. Se hai un compilatore C, puoi scrivere
+e provare i programmi con quello.
+
+
+CHE COSA C'È NELLA CARTELLA
+
+index.html    la pagina da aprire
+tappe/        le lezioni e le prove, un file per ogni strato
+c.js          la macchina che legge ed esegue i programmi in C
+app.js        la mappa, l'editor e le pagine
+stile.css     l'aspetto
+prova.js      il collaudo, per chi modifica il progetto
+README.md     la presentazione su GitHub, con le figure della cartella
+              immagini. Per usare il progetto non servono
+
+
+PER CHI VUOLE AGGIUNGERE UNO STRATO
+
+1. Leggi l'inizio di tappe/inizio.js: spiega com'è fatto uno strato.
+2. Crea tappe/27.js prendendo a modello uno degli altri.
+3. Aggiungi la sua riga in index.html, sotto quella di tappe/26.js.
+4. Se hai Node.js, esegui:  node prova.js
+   Controlla che ogni prova si possa risolvere, che ogni strato poggi su
+   quelli precedenti, e che le parole e i segni principali del C siano spiegati
+   prima di essere usati. Con  node prova.js --gcc  confronta anche ogni
+   programma con un vero compilatore.
+
+
+CHE COSA MANCA RISPETTO AL C COMPLETO
+
+La macchina di c.js non conosce i file, i fili di esecuzione, goto, le macro
+con parametri e gli array di dimensione variabile. Dopo circa mille chiamate
+di funzione una dentro l'altra si ferma. In cambio avvisa, in italiano,
+degli errori di memoria che un compilatore vero lascerebbe passare in
+silenzio.
