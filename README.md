@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="immagini/copertina.svg" width="100%" alt="Fondamenta. Sezione della Terra con 27 strati colorati: una galleria li attraversa tutti, dalla Superficie al Nucleo e poi fuori dall'altra parte, fino al Faro.">
+  <a href="https://hp-ozy.github.io/fondamenta/"><img src="immagini/copertina.svg" width="100%" alt="Fondamenta. Sezione della Terra con 27 strati colorati: una galleria li attraversa tutti, dalla Superficie al Nucleo e poi fuori dall'altra parte, fino al Faro."></a>
 </p>
 
 <h3 align="center">È il 2050 e nessuno sa più programmare. Tu hai trovato questa cartella.</h3>
@@ -10,18 +10,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HP-Ozy/fondamenta/archive/refs/heads/main.zip"><b>Scarica la cartella</b></a>
+  <a href="https://hp-ozy.github.io/fondamenta/"><b>Comincia a scavare nel browser</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/HP-Ozy/fondamenta/archive/refs/heads/main.zip">Scarica la cartella</a>
   &nbsp;·&nbsp; <a href="#tre-enigmi-per-vedere-se-ti-piace">Prova tre enigmi qui</a>
   &nbsp;·&nbsp; <a href="#che-cosa-cè-sotto-il-cofano">Guarda com'è fatto</a>
 </p>
 
 ## Come si comincia
 
+**Subito, dal browser:** apri **[hp-ozy.github.io/fondamenta](https://hp-ozy.github.io/fondamenta/)**.
+
+**Da tenere per sempre, senza rete:**
+
 1. [Scarica lo ZIP](https://github.com/HP-Ozy/fondamenta/archive/refs/heads/main.zip) ed estrailo.
 2. Fai doppio clic su `index.html`.
 3. Scava.
 
-I progressi restano nel tuo browser. Non c'è nessun account, e niente esce dal tuo computer.
+I progressi restano nel tuo browser, e quelli della versione online non passano alla cartella scaricata. Non c'è nessun account, e quello che scrivi non esce dal tuo computer.
 
 ## Il viaggio
 
